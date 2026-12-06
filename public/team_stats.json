@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-05T15:01:11.708468+00:00",
-  "total_team_plw": 45916,
+  "generated_at": "2026-12-06T15:01:31.029399+00:00",
+  "total_team_plw": 46256,
   "players": [
     {
       "player_id": "Wyatt Lawson",
-      "mtd_plw": 156,
-      "cumulative_plw": 3216,
+      "mtd_plw": 180,
+      "cumulative_plw": 3240,
       "uscf_rating": 1142,
-      "ck_rating": 2030,
+      "ck_rating": 2027,
       "grade": "2nd"
     },
     {
       "player_id": "Sammy Fialkovskiy",
-      "mtd_plw": 225,
-      "cumulative_plw": 2474,
+      "mtd_plw": 276,
+      "cumulative_plw": 2570,
       "uscf_rating": 1174,
-      "ck_rating": 1908,
+      "ck_rating": 1892,
       "grade": "5th"
     },
     {
@@ -28,15 +28,15 @@
     },
     {
       "player_id": "Rafael Boquin",
-      "mtd_plw": 120,
-      "cumulative_plw": 2102,
+      "mtd_plw": 62,
+      "cumulative_plw": 2108,
       "uscf_rating": 767,
-      "ck_rating": 1622,
+      "ck_rating": 1594,
       "grade": "2nd"
     },
     {
       "player_id": "Alexis Suter Joessel",
-      "mtd_plw": 160,
+      "mtd_plw": 118,
       "cumulative_plw": 1930,
       "uscf_rating": 211,
       "ck_rating": 1312,
@@ -52,7 +52,7 @@
     },
     {
       "player_id": "Dylan Wu",
-      "mtd_plw": 114,
+      "mtd_plw": 92,
       "cumulative_plw": 1659,
       "uscf_rating": 904,
       "ck_rating": 1783,
@@ -60,7 +60,7 @@
     },
     {
       "player_id": "PARKER DOWNING",
-      "mtd_plw": 110,
+      "mtd_plw": 104,
       "cumulative_plw": 1649,
       "uscf_rating": 636,
       "ck_rating": 1706,
@@ -68,18 +68,18 @@
     },
     {
       "player_id": "Anastassi xenos",
-      "mtd_plw": 309,
-      "cumulative_plw": 1579,
+      "mtd_plw": 279,
+      "cumulative_plw": 1600,
       "uscf_rating": 1218,
-      "ck_rating": 1842,
+      "ck_rating": 1819,
       "grade": "3rd"
     },
     {
       "player_id": "Chloe Yip",
-      "mtd_plw": 172,
-      "cumulative_plw": 1522,
+      "mtd_plw": 154,
+      "cumulative_plw": 1534,
       "uscf_rating": 1186,
-      "ck_rating": 1760,
+      "ck_rating": 1765,
       "grade": "4th"
     },
     {
@@ -92,7 +92,7 @@
     },
     {
       "player_id": "Nicephore Suter Joessel",
-      "mtd_plw": 98,
+      "mtd_plw": 58,
       "cumulative_plw": 1250,
       "uscf_rating": 648,
       "ck_rating": 1770,
@@ -100,10 +100,10 @@
     },
     {
       "player_id": "Thomas Walport",
-      "mtd_plw": 578,
-      "cumulative_plw": 1242,
-      "uscf_rating": 0,
-      "ck_rating": 1134,
+      "mtd_plw": 584,
+      "cumulative_plw": 1248,
+      "uscf_rating": 250,
+      "ck_rating": 1120,
       "grade": "0K"
     },
     {
@@ -124,10 +124,10 @@
     },
     {
       "player_id": "Jaxson Vanderpoole",
-      "mtd_plw": 49,
-      "cumulative_plw": 1154,
+      "mtd_plw": 79,
+      "cumulative_plw": 1184,
       "uscf_rating": 1151,
-      "ck_rating": 1833,
+      "ck_rating": 1829,
       "grade": "3rd"
     },
     {
@@ -164,26 +164,26 @@
     },
     {
       "player_id": "Drew Murphy",
-      "mtd_plw": 180,
-      "cumulative_plw": 1043,
+      "mtd_plw": 111,
+      "cumulative_plw": 1064,
       "uscf_rating": 1154,
-      "ck_rating": 1816,
+      "ck_rating": 1771,
       "grade": "4th"
     },
     {
       "player_id": "Sebastian Polizzi",
-      "mtd_plw": 128,
-      "cumulative_plw": 976,
+      "mtd_plw": 138,
+      "cumulative_plw": 994,
       "uscf_rating": 475,
-      "ck_rating": 1523,
+      "ck_rating": 1518,
       "grade": "4th"
     },
     {
       "player_id": "LILIAH FETTNER",
-      "mtd_plw": 0,
-      "cumulative_plw": 927,
+      "mtd_plw": 24,
+      "cumulative_plw": 951,
       "uscf_rating": 900,
-      "ck_rating": 1511,
+      "ck_rating": 1536,
       "grade": "3rd"
     },
     {
@@ -196,8 +196,8 @@
     },
     {
       "player_id": "Jacob Bleiberg",
-      "mtd_plw": 476,
-      "cumulative_plw": 792,
+      "mtd_plw": 486,
+      "cumulative_plw": 802,
       "uscf_rating": 1802,
       "ck_rating": 2254,
       "grade": "4th"
@@ -212,10 +212,10 @@
     },
     {
       "player_id": "Chase Grant",
-      "mtd_plw": 46,
-      "cumulative_plw": 688,
+      "mtd_plw": 52,
+      "cumulative_plw": 694,
       "uscf_rating": 662,
-      "ck_rating": 1344,
+      "ck_rating": 1297,
       "grade": "3rd"
     },
     {
@@ -235,20 +235,20 @@
       "grade": "4th"
     },
     {
+      "player_id": "Nina Lorraine Bradley (Raine)",
+      "mtd_plw": 202,
+      "cumulative_plw": 624,
+      "uscf_rating": 122,
+      "ck_rating": 1039,
+      "grade": "0K"
+    },
+    {
       "player_id": "Glenn Gooch-Raushenbush",
-      "mtd_plw": 123,
+      "mtd_plw": 99,
       "cumulative_plw": 594,
       "uscf_rating": 968,
       "ck_rating": 1870,
       "grade": "3rd"
-    },
-    {
-      "player_id": "Nina Lorraine Bradley (Raine)",
-      "mtd_plw": 152,
-      "cumulative_plw": 574,
-      "uscf_rating": 122,
-      "ck_rating": 993,
-      "grade": "0K"
     },
     {
       "player_id": "Jacob Saleh",
@@ -285,17 +285,17 @@
     {
       "player_id": "Dylan Yip",
       "mtd_plw": 28,
-      "cumulative_plw": 452,
+      "cumulative_plw": 454,
       "uscf_rating": 286,
-      "ck_rating": 1383,
+      "ck_rating": 1380,
       "grade": "1st"
     },
     {
       "player_id": "Myla Walavalkar",
-      "mtd_plw": 0,
-      "cumulative_plw": 418,
+      "mtd_plw": 8,
+      "cumulative_plw": 426,
       "uscf_rating": 417,
-      "ck_rating": 1538,
+      "ck_rating": 1558,
       "grade": "2nd"
     },
     {
@@ -331,20 +331,20 @@
       "grade": "4th"
     },
     {
+      "player_id": "Jeremy Chow",
+      "mtd_plw": 228,
+      "cumulative_plw": 242,
+      "uscf_rating": 558,
+      "ck_rating": 1643,
+      "grade": "4th"
+    },
+    {
       "player_id": "Yoomi Yoon-Winawer",
       "mtd_plw": 15,
       "cumulative_plw": 239,
       "uscf_rating": 605,
       "ck_rating": 1411,
       "grade": "1st"
-    },
-    {
-      "player_id": "Jeremy Chow",
-      "mtd_plw": 222,
-      "cumulative_plw": 236,
-      "uscf_rating": 558,
-      "ck_rating": 1618,
-      "grade": "4th"
     },
     {
       "player_id": "Karitas Farrell",
@@ -396,7 +396,7 @@
     },
     {
       "player_id": "Kai Dhami",
-      "mtd_plw": 20,
+      "mtd_plw": 60,
       "cumulative_plw": 50,
       "uscf_rating": 0,
       "ck_rating": 100,
