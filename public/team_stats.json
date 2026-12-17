@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T16:35:56.285772+00:00",
-  "total_team_plw": 54330,
+  "generated_at": "2026-12-17T12:13:50.256185+00:00",
+  "total_team_plw": 54977,
   "players": [
     {
       "player_id": "Wyatt Lawson",
-      "mtd_plw": 525,
-      "cumulative_plw": 3810,
+      "mtd_plw": 618,
+      "cumulative_plw": 3924,
       "uscf_rating": 1097,
-      "ck_rating": 1871,
+      "ck_rating": 1845,
       "grade": "2nd"
     },
     {
@@ -27,20 +27,20 @@
       "grade": "5th"
     },
     {
+      "player_id": "Chloe Yip",
+      "mtd_plw": 728,
+      "cumulative_plw": 2310,
+      "uscf_rating": 1140,
+      "ck_rating": 1629,
+      "grade": "4th"
+    },
+    {
       "player_id": "Kai Tang",
-      "mtd_plw": 126,
+      "mtd_plw": 100,
       "cumulative_plw": 2274,
       "uscf_rating": 686,
       "ck_rating": 1717,
       "grade": "1st"
-    },
-    {
-      "player_id": "Chloe Yip",
-      "mtd_plw": 659,
-      "cumulative_plw": 2238,
-      "uscf_rating": 1140,
-      "ck_rating": 1779,
-      "grade": "4th"
     },
     {
       "player_id": "Rafael Boquin",
@@ -92,7 +92,7 @@
     },
     {
       "player_id": "Theodore Lewis",
-      "mtd_plw": 172,
+      "mtd_plw": 156,
       "cumulative_plw": 1710,
       "uscf_rating": 1310,
       "ck_rating": 2125,
@@ -102,17 +102,25 @@
       "player_id": "PARKER DOWNING",
       "mtd_plw": 0,
       "cumulative_plw": 1649,
-      "uscf_rating": 639,
+      "uscf_rating": 649,
       "ck_rating": 1706,
       "grade": "1st"
     },
     {
       "player_id": "Chloe Rokosky",
-      "mtd_plw": 48,
-      "cumulative_plw": 1401,
+      "mtd_plw": 182,
+      "cumulative_plw": 1497,
       "uscf_rating": 109,
-      "ck_rating": 1117,
+      "ck_rating": 1195,
       "grade": "0K"
+    },
+    {
+      "player_id": "Ethan Metzer",
+      "mtd_plw": 300,
+      "cumulative_plw": 1403,
+      "uscf_rating": 1235,
+      "ck_rating": 1820,
+      "grade": "4th"
     },
     {
       "player_id": "Nicephore Suter Joessel",
@@ -132,11 +140,19 @@
     },
     {
       "player_id": "Rami Padukone-Mitter",
-      "mtd_plw": 3,
+      "mtd_plw": 0,
       "cumulative_plw": 1308,
       "uscf_rating": 1320,
       "ck_rating": 1971,
       "grade": "4th"
+    },
+    {
+      "player_id": "Cy LeSanghvi",
+      "mtd_plw": 196,
+      "cumulative_plw": 1281,
+      "uscf_rating": 559,
+      "ck_rating": 1587,
+      "grade": "1st"
     },
     {
       "player_id": "Jaxson Vanderpoole",
@@ -147,24 +163,8 @@
       "grade": "3rd"
     },
     {
-      "player_id": "Cy LeSanghvi",
-      "mtd_plw": 158,
-      "cumulative_plw": 1243,
-      "uscf_rating": 559,
-      "ck_rating": 1524,
-      "grade": "1st"
-    },
-    {
-      "player_id": "Ethan Metzer",
-      "mtd_plw": 117,
-      "cumulative_plw": 1220,
-      "uscf_rating": 1235,
-      "ck_rating": 1800,
-      "grade": "4th"
-    },
-    {
       "player_id": "Reznor Kaczmarek",
-      "mtd_plw": 508,
+      "mtd_plw": 498,
       "cumulative_plw": 1189,
       "uscf_rating": 427,
       "ck_rating": 1446,
@@ -172,10 +172,10 @@
     },
     {
       "player_id": "Sebastian Polizzi",
-      "mtd_plw": 38,
-      "cumulative_plw": 1160,
+      "mtd_plw": 42,
+      "cumulative_plw": 1164,
       "uscf_rating": 477,
-      "ck_rating": 1542,
+      "ck_rating": 1435,
       "grade": "4th"
     },
     {
@@ -292,11 +292,19 @@
     },
     {
       "player_id": "Dylan Yip",
-      "mtd_plw": 32,
+      "mtd_plw": 16,
       "cumulative_plw": 480,
       "uscf_rating": 286,
       "ck_rating": 1369,
       "grade": "1st"
+    },
+    {
+      "player_id": "Sofia Gambardella",
+      "mtd_plw": 176,
+      "cumulative_plw": 458,
+      "uscf_rating": 974,
+      "ck_rating": 1581,
+      "grade": "4th"
     },
     {
       "player_id": "Myla Walavalkar",
@@ -312,14 +320,6 @@
       "cumulative_plw": 385,
       "uscf_rating": 711,
       "ck_rating": 1767,
-      "grade": "4th"
-    },
-    {
-      "player_id": "Sofia Gambardella",
-      "mtd_plw": 36,
-      "cumulative_plw": 318,
-      "uscf_rating": 974,
-      "ck_rating": 1724,
       "grade": "4th"
     },
     {
