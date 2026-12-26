@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-25T12:55:47.688015+00:00",
-  "total_team_plw": 60375,
+  "generated_at": "2026-12-26T12:15:44.012819+00:00",
+  "total_team_plw": 60743,
   "players": [
     {
       "player_id": "Wyatt Lawson",
-      "mtd_plw": 345,
-      "cumulative_plw": 4314,
+      "mtd_plw": 297,
+      "cumulative_plw": 4371,
       "uscf_rating": 1140,
-      "ck_rating": 1836,
+      "ck_rating": 1825,
       "grade": "2nd"
     },
     {
       "player_id": "Chloe Yip",
-      "mtd_plw": 678,
-      "cumulative_plw": 3051,
+      "mtd_plw": 726,
+      "cumulative_plw": 3141,
       "uscf_rating": 1153,
-      "ck_rating": 1850,
+      "ck_rating": 1882,
       "grade": "4th"
     },
     {
       "player_id": "Arin Dhami",
-      "mtd_plw": 59,
+      "mtd_plw": 10,
       "cumulative_plw": 2822,
       "uscf_rating": 734,
       "ck_rating": 1452,
@@ -36,10 +36,10 @@
     },
     {
       "player_id": "Kai Tang",
-      "mtd_plw": 30,
-      "cumulative_plw": 2304,
+      "mtd_plw": 70,
+      "cumulative_plw": 2344,
       "uscf_rating": 686,
-      "ck_rating": 1761,
+      "ck_rating": 1829,
       "grade": "1st"
     },
     {
@@ -59,6 +59,14 @@
       "grade": "0K"
     },
     {
+      "player_id": "Reznor Kaczmarek",
+      "mtd_plw": 412,
+      "cumulative_plw": 1905,
+      "uscf_rating": 427,
+      "ck_rating": 1445,
+      "grade": "4th"
+    },
+    {
       "player_id": "Thomas Walport",
       "mtd_plw": 124,
       "cumulative_plw": 1886,
@@ -75,19 +83,11 @@
       "grade": "1st"
     },
     {
-      "player_id": "Reznor Kaczmarek",
-      "mtd_plw": 350,
-      "cumulative_plw": 1853,
-      "uscf_rating": 427,
-      "ck_rating": 1401,
-      "grade": "4th"
-    },
-    {
       "player_id": "Brian Silverman",
-      "mtd_plw": 60,
-      "cumulative_plw": 1800,
+      "mtd_plw": 72,
+      "cumulative_plw": 1812,
       "uscf_rating": 1184,
-      "ck_rating": 1745,
+      "ck_rating": 1762,
       "grade": "3rd"
     },
     {
@@ -108,7 +108,7 @@
     },
     {
       "player_id": "Cy LeSanghvi",
-      "mtd_plw": 322,
+      "mtd_plw": 284,
       "cumulative_plw": 1729,
       "uscf_rating": 564,
       "ck_rating": 1534,
@@ -124,18 +124,18 @@
     },
     {
       "player_id": "Sebastian Polizzi",
-      "mtd_plw": 394,
-      "cumulative_plw": 1558,
+      "mtd_plw": 244,
+      "cumulative_plw": 1576,
       "uscf_rating": 477,
-      "ck_rating": 1438,
+      "ck_rating": 1443,
       "grade": "4th"
     },
     {
       "player_id": "Ethan Metzer",
-      "mtd_plw": 93,
-      "cumulative_plw": 1499,
+      "mtd_plw": 39,
+      "cumulative_plw": 1505,
       "uscf_rating": 1235,
-      "ck_rating": 1847,
+      "ck_rating": 1836,
       "grade": "4th"
     },
     {
@@ -163,6 +163,14 @@
       "grade": "4th"
     },
     {
+      "player_id": "Jaxson Vanderpoole",
+      "mtd_plw": 87,
+      "cumulative_plw": 1352,
+      "uscf_rating": 1137,
+      "ck_rating": 1779,
+      "grade": "3rd"
+    },
+    {
       "player_id": "Oona Muro",
       "mtd_plw": 0,
       "cumulative_plw": 1342,
@@ -171,16 +179,8 @@
       "grade": "1st"
     },
     {
-      "player_id": "Jaxson Vanderpoole",
-      "mtd_plw": 48,
-      "cumulative_plw": 1313,
-      "uscf_rating": 1137,
-      "ck_rating": 1700,
-      "grade": "3rd"
-    },
-    {
       "player_id": "Nina Lorraine Bradley (Raine)",
-      "mtd_plw": 232,
+      "mtd_plw": 122,
       "cumulative_plw": 1162,
       "uscf_rating": 133,
       "ck_rating": 1184,
@@ -211,20 +211,20 @@
       "grade": "4th"
     },
     {
+      "player_id": "Alejandro Sheik",
+      "mtd_plw": 84,
+      "cumulative_plw": 972,
+      "uscf_rating": 732,
+      "ck_rating": 1664,
+      "grade": "4th"
+    },
+    {
       "player_id": "LILIAH FETTNER",
       "mtd_plw": 0,
       "cumulative_plw": 951,
       "uscf_rating": 834,
       "ck_rating": 1536,
       "grade": "3rd"
-    },
-    {
-      "player_id": "Alejandro Sheik",
-      "mtd_plw": 30,
-      "cumulative_plw": 918,
-      "uscf_rating": 732,
-      "ck_rating": 1723,
-      "grade": "4th"
     },
     {
       "player_id": "Chase Grant",
@@ -276,7 +276,7 @@
     },
     {
       "player_id": "Glenn Gooch-Raushenbush",
-      "mtd_plw": 9,
+      "mtd_plw": 0,
       "cumulative_plw": 603,
       "uscf_rating": 1184,
       "ck_rating": 1856,
