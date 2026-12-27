@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T12:15:44.012819+00:00",
-  "total_team_plw": 60743,
+  "generated_at": "2026-12-27T12:30:00.134909+00:00",
+  "total_team_plw": 60806,
   "players": [
     {
       "player_id": "Wyatt Lawson",
-      "mtd_plw": 297,
+      "mtd_plw": 216,
       "cumulative_plw": 4371,
       "uscf_rating": 1140,
       "ck_rating": 1825,
@@ -12,10 +12,10 @@
     },
     {
       "player_id": "Chloe Yip",
-      "mtd_plw": 726,
-      "cumulative_plw": 3141,
+      "mtd_plw": 666,
+      "cumulative_plw": 3186,
       "uscf_rating": 1153,
-      "ck_rating": 1882,
+      "ck_rating": 1804,
       "grade": "4th"
     },
     {
@@ -108,10 +108,10 @@
     },
     {
       "player_id": "Cy LeSanghvi",
-      "mtd_plw": 284,
-      "cumulative_plw": 1729,
+      "mtd_plw": 302,
+      "cumulative_plw": 1747,
       "uscf_rating": 564,
-      "ck_rating": 1534,
+      "ck_rating": 1525,
       "grade": "1st"
     },
     {
@@ -124,7 +124,7 @@
     },
     {
       "player_id": "Sebastian Polizzi",
-      "mtd_plw": 244,
+      "mtd_plw": 228,
       "cumulative_plw": 1576,
       "uscf_rating": 477,
       "ck_rating": 1443,
@@ -132,7 +132,7 @@
     },
     {
       "player_id": "Ethan Metzer",
-      "mtd_plw": 39,
+      "mtd_plw": 27,
       "cumulative_plw": 1505,
       "uscf_rating": 1235,
       "ck_rating": 1836,
@@ -164,7 +164,7 @@
     },
     {
       "player_id": "Jaxson Vanderpoole",
-      "mtd_plw": 87,
+      "mtd_plw": 54,
       "cumulative_plw": 1352,
       "uscf_rating": 1137,
       "ck_rating": 1779,
@@ -196,7 +196,7 @@
     },
     {
       "player_id": "Drew Murphy",
-      "mtd_plw": 18,
+      "mtd_plw": 0,
       "cumulative_plw": 1139,
       "uscf_rating": 1276,
       "ck_rating": 1864,
@@ -212,7 +212,7 @@
     },
     {
       "player_id": "Alejandro Sheik",
-      "mtd_plw": 84,
+      "mtd_plw": 54,
       "cumulative_plw": 972,
       "uscf_rating": 732,
       "ck_rating": 1664,
@@ -260,7 +260,7 @@
     },
     {
       "player_id": "Dylan Yip",
-      "mtd_plw": 170,
+      "mtd_plw": 54,
       "cumulative_plw": 650,
       "uscf_rating": 286,
       "ck_rating": 1442,
@@ -268,7 +268,7 @@
     },
     {
       "player_id": "Sofia Gambardella",
-      "mtd_plw": 58,
+      "mtd_plw": 24,
       "cumulative_plw": 624,
       "uscf_rating": 919,
       "ck_rating": 1556,
@@ -324,7 +324,7 @@
     },
     {
       "player_id": "Jeremy Chow",
-      "mtd_plw": 144,
+      "mtd_plw": 72,
       "cumulative_plw": 402,
       "uscf_rating": 558,
       "ck_rating": 1536,
@@ -412,7 +412,7 @@
     },
     {
       "player_id": "Kai Dhami",
-      "mtd_plw": 4,
+      "mtd_plw": 0,
       "cumulative_plw": 54,
       "uscf_rating": 0,
       "ck_rating": 105,
