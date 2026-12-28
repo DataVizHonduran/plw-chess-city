@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-27T12:30:00.134909+00:00",
-  "total_team_plw": 60806,
+  "generated_at": "2026-12-28T15:20:18.816851+00:00",
+  "total_team_plw": 61309,
   "players": [
     {
       "player_id": "Wyatt Lawson",
-      "mtd_plw": 216,
-      "cumulative_plw": 4371,
+      "mtd_plw": 252,
+      "cumulative_plw": 4440,
       "uscf_rating": 1140,
-      "ck_rating": 1825,
+      "ck_rating": 1827,
       "grade": "2nd"
     },
     {
       "player_id": "Chloe Yip",
-      "mtd_plw": 666,
-      "cumulative_plw": 3186,
+      "mtd_plw": 735,
+      "cumulative_plw": 3321,
       "uscf_rating": 1153,
-      "ck_rating": 1804,
+      "ck_rating": 1883,
       "grade": "4th"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "player_id": "Sammy Fialkovskiy",
-      "mtd_plw": 42,
+      "mtd_plw": 9,
       "cumulative_plw": 2699,
       "uscf_rating": 1153,
       "ck_rating": 1942,
@@ -44,10 +44,10 @@
     },
     {
       "player_id": "Rafael Boquin",
-      "mtd_plw": 144,
-      "cumulative_plw": 2248,
+      "mtd_plw": 150,
+      "cumulative_plw": 2256,
       "uscf_rating": 778,
-      "ck_rating": 1459,
+      "ck_rating": 1492,
       "grade": "2nd"
     },
     {
@@ -84,7 +84,7 @@
     },
     {
       "player_id": "Brian Silverman",
-      "mtd_plw": 72,
+      "mtd_plw": 12,
       "cumulative_plw": 1812,
       "uscf_rating": 1184,
       "ck_rating": 1762,
@@ -108,7 +108,7 @@
     },
     {
       "player_id": "Cy LeSanghvi",
-      "mtd_plw": 302,
+      "mtd_plw": 118,
       "cumulative_plw": 1747,
       "uscf_rating": 564,
       "ck_rating": 1525,
@@ -124,7 +124,7 @@
     },
     {
       "player_id": "Sebastian Polizzi",
-      "mtd_plw": 228,
+      "mtd_plw": 126,
       "cumulative_plw": 1576,
       "uscf_rating": 477,
       "ck_rating": 1443,
@@ -132,7 +132,7 @@
     },
     {
       "player_id": "Ethan Metzer",
-      "mtd_plw": 27,
+      "mtd_plw": 15,
       "cumulative_plw": 1505,
       "uscf_rating": 1235,
       "ck_rating": 1836,
@@ -147,20 +147,20 @@
       "grade": "0K"
     },
     {
+      "player_id": "Rami Padukone-Mitter",
+      "mtd_plw": 27,
+      "cumulative_plw": 1386,
+      "uscf_rating": 1269,
+      "ck_rating": 2103,
+      "grade": "4th"
+    },
+    {
       "player_id": "Nicephore Suter Joessel",
       "mtd_plw": 0,
       "cumulative_plw": 1360,
       "uscf_rating": 723,
       "ck_rating": 1827,
       "grade": "2nd"
-    },
-    {
-      "player_id": "Rami Padukone-Mitter",
-      "mtd_plw": 30,
-      "cumulative_plw": 1359,
-      "uscf_rating": 1269,
-      "ck_rating": 2032,
-      "grade": "4th"
     },
     {
       "player_id": "Jaxson Vanderpoole",
@@ -188,7 +188,7 @@
     },
     {
       "player_id": "Julian Hernandez",
-      "mtd_plw": 68,
+      "mtd_plw": 0,
       "cumulative_plw": 1148,
       "uscf_rating": 0,
       "ck_rating": 1303,
@@ -244,7 +244,7 @@
     },
     {
       "player_id": "Sebastian (Bash) Herrick",
-      "mtd_plw": 74,
+      "mtd_plw": 0,
       "cumulative_plw": 744,
       "uscf_rating": 641,
       "ck_rating": 1650,
@@ -252,7 +252,7 @@
     },
     {
       "player_id": "Julian Berger",
-      "mtd_plw": 66,
+      "mtd_plw": 46,
       "cumulative_plw": 726,
       "uscf_rating": 162,
       "ck_rating": 1304,
@@ -260,7 +260,7 @@
     },
     {
       "player_id": "Dylan Yip",
-      "mtd_plw": 54,
+      "mtd_plw": 32,
       "cumulative_plw": 650,
       "uscf_rating": 286,
       "ck_rating": 1442,
@@ -268,7 +268,7 @@
     },
     {
       "player_id": "Sofia Gambardella",
-      "mtd_plw": 24,
+      "mtd_plw": 22,
       "cumulative_plw": 624,
       "uscf_rating": 919,
       "ck_rating": 1556,
@@ -324,11 +324,19 @@
     },
     {
       "player_id": "Jeremy Chow",
-      "mtd_plw": 72,
+      "mtd_plw": 64,
       "cumulative_plw": 402,
       "uscf_rating": 558,
       "ck_rating": 1536,
       "grade": "4th"
+    },
+    {
+      "player_id": "Lyra Mattis",
+      "mtd_plw": 264,
+      "cumulative_plw": 396,
+      "uscf_rating": 428,
+      "ck_rating": 1419,
+      "grade": "1st"
     },
     {
       "player_id": "Calvin Kuchar",
@@ -377,14 +385,6 @@
       "uscf_rating": 124,
       "ck_rating": 1043,
       "grade": "2nd"
-    },
-    {
-      "player_id": "Lyra Mattis",
-      "mtd_plw": 0,
-      "cumulative_plw": 132,
-      "uscf_rating": 428,
-      "ck_rating": 1325,
-      "grade": "1st"
     },
     {
       "player_id": "Ellie Polavarapu",
